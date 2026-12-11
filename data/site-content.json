@@ -1,0 +1,160 @@
+﻿{
+  "organization": {
+    "name": "DOS MULTI SERVICES PVT. LTD.",
+    "tagline": "Skills, Training & Digital Business Solutions",
+    "website": "www.dosnpl.com",
+    "email": "info@dosnpl.com",
+    "phones": ["9857058707", "9867507700"],
+    "officePhone": "071-531573",
+    "whatsapp": "9779857058707",
+    "address": "Butwal-8, Milanchowk, Rupandehi, Lumbini Province, Nepal",
+    "landmark": "Opposite Siddhartha Bank",
+    "facebookUrl": "https://www.facebook.com/dosmultiservices",
+    "businessHours": [
+      { "days": "Sunday - Friday", "hours": "6:30 AM - 7:00 PM" },
+      { "days": "Saturday", "hours": "8:00 AM - 2:00 PM (Mock Tests & Workshops)" }
+    ]
+  },
+  "digitalServices": [
+    {
+      "id": "pan-reg",
+      "title": "PAN Registration Assistance",
+      "category": "Tax & Registration",
+      "desc": "Guided document preparation and online application assistance for Personal and Business Permanent Account Number (PAN) registration."
+    },
+    {
+      "id": "vat-reg",
+      "title": "VAT Registration Assistance",
+      "category": "Tax & Registration",
+      "desc": "Support with Value Added Tax (VAT) eligibility assessment, checklist preparation, and application filing assistance for businesses."
+    },
+    {
+      "id": "tax-filing",
+      "title": "Tax Filing Assistance",
+      "category": "Tax & Compliance",
+      "desc": "Organized preparation support for monthly/trimester VAT returns and annual income tax filing documentation (D01/D02/D03) as per client records."
+    },
+    {
+      "id": "tds-etds",
+      "title": "TDS and eTDS Assistance",
+      "category": "Tax & Compliance",
+      "desc": "Accurate calculation of Tax Deducted at Source (TDS) on salaries, rent, and vendor payments along with eTDS statement entry support."
+    },
+    {
+      "id": "accounting-bookkeeping",
+      "title": "Accounting and Bookkeeping",
+      "category": "Finance Operations",
+      "desc": "Ongoing monthly voucher entry, ledger reconciliation, bank reconciliation, and NFRS-aligned internal financial reporting for SMEs."
+    },
+    {
+      "id": "payroll-mgmt",
+      "title": "Payroll Management",
+      "category": "Finance Operations",
+      "desc": "Monthly salary sheet preparation, SSF/PF/CIT deductions, income tax slab calculations, and staff payslip generation."
+    },
+    {
+      "id": "business-docs",
+      "title": "Business Documentation Assistance",
+      "category": "Business Support",
+      "desc": "Professional typing, proposals, company profiles, official letters, agreement formatting, and renewal documentation support."
+    },
+    {
+      "id": "computer-office",
+      "title": "Computer and Office Services",
+      "category": "Office Solutions",
+      "desc": "Excel data cleanup, spreadsheet automation, custom forms, Nepali/English typing, and office software setup support."
+    },
+    {
+      "id": "digital-marketing",
+      "title": "Digital Marketing",
+      "category": "Growth & Online",
+      "desc": "Local SEO optimization, Facebook & social media campaign management, Google Business Profile setup, and content strategy for Butwal businesses."
+    },
+    {
+      "id": "web-development",
+      "title": "Website Development",
+      "category": "Growth & Online",
+      "desc": "Fast, mobile-responsive corporate websites, educational portals, and business landing pages built for performance and search visibility."
+    },
+    {
+      "id": "business-tech",
+      "title": "Business Technology Support",
+      "category": "IT & Productivity",
+      "desc": "Accounting software setup (Tally Prime/Swastik), cloud backup workflows, AI productivity adoption, and staff computer training."
+    }
+  ],
+  "successStories": [
+    {
+      "name": "Suman Thapa",
+      "program": "NFRS Professional Accounting",
+      "outcome": "Appointed Junior Accountant at a Trading House in Butwal",
+      "quote": "Practicing real VAT bills, Tally Prime, and eTDS entries at DOS gave me the exact confidence interviewers tested."
+    },
+    {
+      "name": "Prakash Gurung",
+      "program": "Korean Language & EPS-TOPIK",
+      "outcome": "Scored 95+ in UBT Practice & Cleared EPS-TOPIK",
+      "quote": "Daily listening drills and the online UBT mock test portal helped me manage time effortlessly during the final exam."
+    },
+    {
+      "name": "Anjali Sharma",
+      "program": "German Language (A1 - B1)",
+      "outcome": "Cleared Goethe B1 & Prepared for Ausbildung",
+      "quote": "Small batch speaking sessions and structured grammar charts made German B1 achievable within months."
+    },
+    {
+      "name": "Ramesh Bhandari",
+      "program": "Advanced Excel & AI for Office",
+      "outcome": "Promoted to Senior Admin & MIS Coordinator",
+      "quote": "PivotTables, XLOOKUP, and AI workflow prompts cut my weekly reporting time in half."
+    }
+  ],
+  "testimonials": [
+    {
+      "name": "Kamal Poudel",
+      "role": "Business Owner, Milanchowk Butwal",
+      "text": "DOS Multi Services not only trained our accounts staff in Tally and VAT compliance but also helped streamline our monthly bookkeeping."
+    },
+    {
+      "name": "Sita K.C.",
+      "role": "BBS Graduate & Accounting Trainee",
+      "text": "College taught theory, but DOS taught how actual Nepali businesses handle PAN, VAT, payroll, and Excel reports."
+    },
+    {
+      "name": "Deepak Pun",
+      "role": "EPS-TOPIK Candidate",
+      "text": "Bishnu sir explains Korean grammar very clearly, and the free UBT mock test system on dosnpl.com is super helpful for revision."
+    }
+  ],
+  "studentResources": [
+    {
+      "title": "NFRS Accounting Cycle & Journal Quick Reference (PDF Guide)",
+      "category": "Professional Accounting",
+      "format": "PDF / Study Sheet",
+      "size": "1.2 MB",
+      "summary": "Step-by-step voucher rules, VAT rates, and TDS section summary for Nepal."
+    },
+    {
+      "title": "Advanced Excel Formula Cheat Sheet (XLOOKUP, SUMIFS, Pivot)",
+      "category": "Computer Training",
+      "format": "PDF / Practice Workbook",
+      "size": "850 KB",
+      "summary": "25 essential office formulas with practical business examples."
+    },
+    {
+      "title": "EPS-TOPIK 500 High-Frequency Korean Verbs & Nouns",
+      "category": "Korean Language",
+      "format": "PDF / Audio Companion",
+      "size": "1.6 MB",
+      "summary": "Categorized workplace, factory, and daily-life Korean vocabulary list."
+    },
+    {
+      "title": "German A1-B1 Essential Connectors & Articles Table",
+      "category": "German Language",
+      "format": "PDF Grammar Chart",
+      "size": "720 KB",
+      "summary": "Nominative, Accusative, Dative, Genitive articles and Nebensatz word order."
+    }
+  ]
+}
+

@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Course Syllabus &amp; Details | DOS Multi Services Pvt. Ltd.</title>
+  <meta name="description" content="Detailed course syllabus, learning outcomes, class schedule, and admission inquiry at DOS Multi Services Pvt. Ltd., Butwal.">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/responsive.css">
+</head>
+<body data-page="course-detail">
+  <a class="skip-link" href="#mainContent">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-logo-link">
+        <div class="brand-logo-slot">DOS</div>
+        <div class="brand-text">
+          <span class="brand-name">DOS MULTI SERVICES</span>
+          <span class="brand-tagline">Pvt. Ltd. &bull; Butwal, Nepal</span>
+        </div>
+      </a>
+      <nav id="mainNav" class="main-nav" aria-label="Main Navigation">
+        <div class="nav-item"><a href="index.html" class="nav-link">Home</a></div>
+        <div class="nav-item"><a href="about.html" class="nav-link">About Us</a></div>
+        <div class="nav-item"><a href="accounting.html" class="nav-link">Professional Accounting</a></div>
+        <div class="nav-item"><a href="computer.html" class="nav-link active">Computer Training</a></div>
+        <div class="nav-item"><a href="korean.html" class="nav-link">Korean</a></div>
+        <div class="nav-item"><a href="german.html" class="nav-link">German</a></div>
+        <div class="nav-item"><a href="mock-test.html" class="nav-link">Mock Test</a></div>
+        <div class="nav-item"><a href="digital-services.html" class="nav-link">Digital Services</a></div>
+        <div class="nav-item"><a href="contact.html" class="nav-link">Contact Us</a></div>
+      </nav>
+      <div class="header-actions">
+        <a href="computer.html" class="btn btn-sm btn-outline">All Courses</a>
+        <button id="mobileMenuBtn" class="mobile-menu-btn" aria-label="Toggle Menu">&#9776;</button>
+      </div>
+    </div>
+  </header>
+
+  <section class="page-banner">
+    <div class="container">
+      <div class="breadcrumb"><a href="index.html">Home</a> / <a href="computer.html">Computer Training</a> / <span id="detailBreadcrumb">Course Detail</span></div>
+      <h1 id="detailTitle">Loading Course...</h1>
+      <p id="detailDesc"></p>
+    </div>
+  </section>
+
+  <main id="mainContent" class="section">
+    <div class="container grid grid-2" style="align-items:start;gap:36px;">
+      <div>
+        <div id="detailMeta" class="flex-center mb-3"></div>
+        <h2 style="font-size:1.35rem;font-weight:800;color:var(--navy-900);margin-bottom:12px;">Course Syllabus</h2>
+        <div id="detailSyllabus" class="mb-4"></div>
+        <h2 style="font-size:1.35rem;font-weight:800;color:var(--navy-900);margin-bottom:12px;">Learning Outcomes</h2>
+        <ul id="detailOutcomes" class="text-muted"></ul>
+      </div>
+      <div>
+        <div class="hero-image-card mb-3">
+          <img id="detailImage" src="assets/images/computer-ai-class.svg" alt="Course Preview">
+        </div>
+        <div class="card card-static">
+          <h3 style="font-size:1.15rem;font-weight:700;color:var(--navy-900);margin-bottom:10px;">Enroll in This Program</h3>
+          <p class="text-sm text-muted mb-3">Hands-on computer lab training at Butwal-8, Milanchowk with flexible shifts.</p>
+          <div class="flex-center">
+            <button id="detailApplyBtn" type="button" class="btn btn-accent" data-open-apply data-course="">Admission Inquiry</button>
+            <a href="mock-test.html" class="btn btn-green">Try Free Mock Test</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom">
+        <span>&copy; 2026 DOS MULTI SERVICES PVT. LTD. &bull; Butwal-8, Milanchowk</span>
+        <span>Phone: 9857058707 / 9867507700 | info@dosnpl.com</span>
+      </div>
+    </div>
+  </footer>
+
+  <div id="applyModal" class="modal-backdrop" role="dialog" aria-modal="true">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <h2 style="font-size:1.2rem;font-weight:800;">Course Admission Inquiry</h2>
+        <button type="button" class="modal-close" data-close-modal>&times;</button>
+      </div>
+      <form data-dos-form="registration" novalidate>
+        <div class="form-grid">
+          <div class="form-group"><label class="form-label">Full Name <span class="req">*</span></label><input type="text" name="fullName" class="form-control" required><span class="form-error"></span></div>
+          <div class="form-group"><label class="form-label">Mobile <span class="req">*</span></label><input type="tel" name="mobile" class="form-control" required><span class="form-error"></span></div>
+          <div class="form-group full"><label class="form-label">Selected Course</label><select name="course" class="form-control"><option>Advanced Excel</option></select></div>
+        </div>
+        <button type="submit" class="btn btn-accent">Submit Inquiry</button>
+      </form>
+    </div>
+  </div>
+
+  <script src="assets/js/api.js"></script>
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/registration.js"></script>
+  <script src="assets/js/courses.js"></script>
+</body>
+</html>

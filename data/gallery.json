@@ -1,0 +1,51 @@
+﻿[
+  {
+    "id": "gal-01",
+    "title": "Practical Computer & Accounting Lab Session",
+    "category": "Classroom Activities",
+    "image": "assets/images/accounting-lab.jpg",
+    "date": "2026-11-28",
+    "caption": "Trainees practicing Tally Prime voucher entries and Excel reconciliation sheets at our Milanchowk lab."
+  },
+  {
+    "id": "gal-02",
+    "title": "Korean & German Interactive Language Class",
+    "category": "Student Training",
+    "image": "assets/images/language-class.jpg",
+    "date": "2026-11-22",
+    "caption": "Instructor-led speaking and listening drills for EPS-TOPIK and Goethe exam preparation."
+  },
+  {
+    "id": "gal-03",
+    "title": "Annual Training Certificate Distribution Ceremony",
+    "category": "Certificate Distribution",
+    "image": "assets/images/certificate-ceremony.jpg",
+    "date": "2026-11-15",
+    "caption": "Graduating trainees receiving completion certificates for NFRS Accounting and Advanced Computer programs."
+  },
+  {
+    "id": "gal-04",
+    "title": "AI for Office Professionals & Excel Dashboard Workshop",
+    "category": "Workshops and Seminars",
+    "image": "assets/images/computer-ai-class.svg",
+    "date": "2026-11-08",
+    "caption": "Saturday hands-on seminar on combining Power Query, PivotTables, and AI productivity workflows."
+  },
+  {
+    "id": "gal-05",
+    "title": "Top Scorers & Career Placement Recognition",
+    "category": "Student Achievements",
+    "image": "assets/images/hero-training.svg",
+    "date": "2026-10-30",
+    "caption": "Celebrating DOS alumni placed in Butwal accounting firms and students scoring 95%+ in UBT mock tests."
+  },
+  {
+    "id": "gal-06",
+    "title": "Orientation & Career Counseling Day at DOS Butwal",
+    "category": "DOS Events",
+    "image": "assets/images/certificate-ceremony.jpg",
+    "date": "2026-10-20",
+    "caption": "New batch orientation welcoming students and entrepreneurs at Butwal-8, Milanchowk."
+  }
+]
+

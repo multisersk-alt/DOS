@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Campus Gallery | DOS Multi Services Pvt. Ltd.</title>
+  <meta name="description" content="Photos of Classroom Activities, Student Training, Certificate Distribution, Workshops, Student Achievements, and DOS Events in Butwal.">
+  <link rel="canonical" href="https://www.dosnpl.com/gallery.html">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/responsive.css">
+</head>
+<body data-page="gallery">
+  <a class="skip-link" href="#mainContent">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-logo-link">
+        <div class="brand-logo-slot">DOS</div>
+        <div class="brand-text">
+          <span class="brand-name">DOS MULTI SERVICES</span>
+          <span class="brand-tagline">Pvt. Ltd. &bull; Butwal, Nepal</span>
+        </div>
+      </a>
+      <nav id="mainNav" class="main-nav" aria-label="Main Navigation">
+        <div class="nav-item"><a href="index.html" class="nav-link">Home</a></div>
+        <div class="nav-item"><a href="about.html" class="nav-link">About Us</a></div>
+        <div class="nav-item"><a href="accounting.html" class="nav-link">Professional Accounting</a></div>
+        <div class="nav-item"><a href="computer.html" class="nav-link">Computer Training</a></div>
+        <div class="nav-item"><a href="korean.html" class="nav-link">Korean</a></div>
+        <div class="nav-item"><a href="german.html" class="nav-link">German</a></div>
+        <div class="nav-item"><a href="mock-test.html" class="nav-link">Mock Test</a></div>
+        <div class="nav-item"><a href="digital-services.html" class="nav-link">Digital Services</a></div>
+        <div class="nav-item"><a href="gallery.html" class="nav-link active">Gallery</a></div>
+        <div class="nav-item"><a href="blog.html" class="nav-link">Blog &amp; News</a></div>
+        <div class="nav-item"><a href="jobs.html" class="nav-link">Job Portal</a></div>
+        <div class="nav-item"><a href="contact.html" class="nav-link">Contact Us</a></div>
+      </nav>
+      <div class="header-actions">
+        <a href="mock-test.html" class="btn btn-sm btn-green btn-outline-mobile-hide">Mock Test</a>
+        <button id="mobileMenuBtn" class="mobile-menu-btn" aria-label="Toggle Menu">&#9776;</button>
+      </div>
+    </div>
+  </header>
+
+  <section class="page-banner">
+    <div class="container">
+      <div class="breadcrumb"><a href="index.html">Home</a> / <span>Gallery</span></div>
+      <h1>DOS Campus Life &amp; Training Gallery</h1>
+      <p>Click any photo to view full size across Classroom Activities, Student Training, Certificate Distribution, Workshops &amp; Achievements.</p>
+    </div>
+  </section>
+
+  <main id="mainContent" class="section">
+    <div class="container">
+      <div id="galleryFilterBar" class="filter-bar"></div>
+      <div id="galleryGrid" class="gallery-grid"></div>
+    </div>
+  </main>
+
+  <!-- Lightbox Modal -->
+  <div id="galleryLightbox" class="modal-backdrop" role="dialog" aria-modal="true">
+    <div class="modal-dialog" style="max-width:780px;">
+      <div class="modal-header">
+        <h2 id="lightboxTitle" style="font-size:1.15rem;font-weight:800;color:var(--navy-900);">Photo Preview</h2>
+        <button type="button" class="modal-close" data-close-lightbox>&times;</button>
+      </div>
+      <img id="lightboxImg" src="" alt="Gallery preview" style="width:100%;max-height:65vh;object-fit:contain;border-radius:8px;margin-bottom:12px;">
+      <p id="lightboxCaption" class="text-sm text-muted"></p>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom">
+        <span>&copy; 2026 DOS MULTI SERVICES PVT. LTD. &bull; Butwal-8, Milanchowk</span>
+        <span>Phone: 9857058707 / 9867507700 | info@dosnpl.com</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/api.js"></script>
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/gallery.js"></script>
+</body>
+</html>

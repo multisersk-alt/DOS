@@ -1,0 +1,78 @@
+﻿[
+  {
+    "id": "job-01",
+    "title": "Junior Accountant (Tally Prime & VAT)",
+    "company": "Lumbini Agro & Trading Pvt. Ltd.",
+    "location": "Butwal-8, Rupandehi",
+    "type": "Full-Time",
+    "category": "Accounting & Finance",
+    "salary": "NPR 22,000 - 28,000 / month",
+    "deadline": "2026-12-28",
+    "requirements": [
+      "BBS / BBA or NFRS Practical Accounting Training completed",
+      "Hands-on command of Tally Prime, VAT billing, and BRS",
+      "Good working knowledge of MS Excel"
+    ]
+  },
+  {
+    "id": "job-02",
+    "title": "Accounts & Tax Assistant (Swastik & eTDS)",
+    "company": "Siddhartha Distributors Group",
+    "location": "Tilottama-2, Rupandehi",
+    "type": "Full-Time",
+    "category": "Accounting & Finance",
+    "salary": "NPR 25,000 - 32,000 / month",
+    "deadline": "2026-12-30",
+    "requirements": [
+      "Experience with Swastik Accounting Software & IRD eTDS entries",
+      "Monthly VAT return preparation and party reconciliation",
+      "Strong Excel reporting skills"
+    ]
+  },
+  {
+    "id": "job-03",
+    "title": "Office Administrator & MIS Coordinator",
+    "company": "Western Valley Logistics",
+    "location": "Bhairahawa, Rupandehi",
+    "type": "Full-Time",
+    "category": "Office & IT",
+    "salary": "NPR 20,000 - 26,000 / month",
+    "deadline": "2027-01-05",
+    "requirements": [
+      "Advanced Excel (XLOOKUP, PivotTables) & MS Word proficiency",
+      "Nepali & English typing + official email correspondence",
+      "AI productivity tool familiarity is a plus"
+    ]
+  },
+  {
+    "id": "job-04",
+    "title": "Digital Marketing & Content Executive",
+    "company": "DOS Digital Client Network",
+    "location": "Butwal, Milanchowk",
+    "type": "Full-Time / Hybrid",
+    "category": "Digital & Marketing",
+    "salary": "NPR 20,000 - 30,000 / month",
+    "deadline": "2027-01-08",
+    "requirements": [
+      "Social media campaign management, Canva/AI visual tools",
+      "Basic SEO content writing and Meta Ads reporting",
+      "Portfolio or practical project samples"
+    ]
+  },
+  {
+    "id": "job-05",
+    "title": "German Ausbildung Career Pathway (Nursing / Gastronomy / Mechatronics)",
+    "company": "Information & Language Prep Track",
+    "location": "Germany (Prep in Butwal)",
+    "type": "Language & Career Track",
+    "category": "Overseas Language Pathways",
+    "salary": "Apprenticeship Stipend (Per German Standards)",
+    "deadline": "Ongoing Batch Enrollment",
+    "requirements": [
+      "Completion of German B1/B2 (Goethe Certificate)",
+      "+2 / Diploma academic credentials",
+      "German-format CV & interview readiness coaching"
+    ]
+  }
+]
+

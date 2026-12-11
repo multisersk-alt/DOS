@@ -1,0 +1,665 @@
+﻿{
+  "categories": [
+    {
+      "id": "accounting",
+      "name": "Professional Accounting Mock Test",
+      "shortName": "Accounting",
+      "description": "NFRS accounting cycle, Tally Prime, Swastik, VAT, TDS/eTDS, and Payroll questions."
+    },
+    {
+      "id": "basic-computer",
+      "name": "Basic Computer Mock Test",
+      "shortName": "Basic Computer",
+      "description": "Hardware, Windows OS, networking fundamentals, file management, and internet safety."
+    },
+    {
+      "id": "advanced-excel",
+      "name": "Advanced Excel Mock Test",
+      "shortName": "Advanced Excel",
+      "description": "XLOOKUP, INDEX-MATCH, PivotTables, SUMIFS, Power Query, and dynamic charts."
+    },
+    {
+      "id": "ms-office",
+      "name": "Microsoft Office Mock Test",
+      "shortName": "MS Office",
+      "description": "Word, Excel, PowerPoint, and Access combined office productivity assessment."
+    },
+    {
+      "id": "korean-eps",
+      "name": "Korean EPS-TOPIK Mock Test",
+      "shortName": "Korean EPS-TOPIK",
+      "description": "Vocabulary, standard textbook grammar, workplace signs, and reading comprehension."
+    },
+    {
+      "id": "korean-ubt",
+      "name": "Korean UBT Listening and Reading Practice",
+      "shortName": "Korean UBT",
+      "description": "Interactive UBT format combining audio listening prompts, visual signs, and reading items."
+    },
+    {
+      "id": "german-a1",
+      "name": "German A1 Mock Test",
+      "shortName": "German A1",
+      "description": "Start Deutsch 1 articles, greetings, present tense, HÃ¶ren listening, and Lesen."
+    },
+    {
+      "id": "german-a2",
+      "name": "German A2 Mock Test",
+      "shortName": "German A2",
+      "description": "Perfekt past tense, Dative prepositions, weil/dass clauses, and everyday dialogue."
+    },
+    {
+      "id": "german-b1",
+      "name": "German B1 Mock Test",
+      "shortName": "German B1",
+      "description": "Goethe B1 grammar, Konjunktiv II, passive voice, formal letters, and comprehension."
+    },
+    {
+      "id": "german-b2",
+      "name": "German B2 Mock Test",
+      "shortName": "German B2",
+      "description": "Upper-intermediate nominalization, connectors, workplace & academic German."
+    },
+    {
+      "id": "gk-iq",
+      "name": "General Knowledge and IQ Test",
+      "shortName": "GK & IQ",
+      "description": "Nepal GK, logical reasoning, quantitative aptitude, and visual chart/pattern IQ."
+    }
+  ],
+  "tests": [
+    {
+      "id": "test-acc-01",
+      "categoryId": "accounting",
+      "title": "NFRS Accounting, VAT & Tally Prime Set A",
+      "durationMinutes": 15,
+      "passingPercentage": 60,
+      "marksPerQuestion": 2,
+      "published": true,
+      "instructions": "Practice test covering Manual Accounting, NFRS statements, Tally Prime shortcuts, Nepal VAT (13%), and TDS rules. This is a practice assessment for skill evaluation.",
+      "questions": [
+        {
+          "id": "acc-q1",
+          "subject": "Accounting Fundamentals",
+          "question": "Under the double-entry accounting system, an increase in an Asset account and an increase in a Liability account are recorded respectively as:",
+          "options": ["Debit and Credit", "Credit and Debit", "Debit and Debit", "Credit and Credit"],
+          "correctIndex": 0,
+          "explanation": "Assets have a normal debit balance (increase with Debit), while Liabilities have a normal credit balance (increase with Credit)."
+        },
+        {
+          "id": "acc-q2",
+          "subject": "Nepal VAT & Taxation",
+          "question": "What is the standard Value Added Tax (VAT) rate currently applicable on taxable goods and services in Nepal?",
+          "options": ["10%", "13%", "15%", "18%"],
+          "correctIndex": 1,
+          "explanation": "Under Nepal's Value Added Tax Act, the standard VAT rate is 13% (with 0% on exports and exempt status on specified essential items)."
+        },
+        {
+          "id": "acc-q3",
+          "subject": "Tally Prime Software",
+          "question": "In Tally Prime, which function key is used to record a Contra Voucher (cash deposit or withdrawal between cash and bank)?",
+          "options": ["F4", "F5", "F6", "F7"],
+          "correctIndex": 0,
+          "explanation": "In Tally Prime: F4 = Contra, F5 = Payment, F6 = Receipt, F7 = Journal, F8 = Sales, F9 = Purchase."
+        },
+        {
+          "id": "acc-q4",
+          "subject": "NFRS Reporting",
+          "question": "Which NFRS statement shows a company's Assets, Liabilities, and Equity at a specific reporting date?",
+          "options": ["Statement of Cash Flows", "Statement of Profit or Loss", "Statement of Financial Position", "Trial Balance"],
+          "correctIndex": 2,
+          "explanation": "Under NFRS / IAS 1, the Balance Sheet is titled 'Statement of Financial Position' and reports Assets, Liabilities, and Equity as of a reporting date."
+        },
+        {
+          "id": "acc-q5",
+          "subject": "TDS & Compliance",
+          "question": "If a VAT-registered service provider issues a VAT invoice of NPR 113,000 (NPR 100,000 taxable + 13% VAT) to a company, on which amount is TDS generally calculated?",
+          "options": ["NPR 113,000 (gross with VAT)", "NPR 100,000 (amount excluding VAT)", "NPR 13,000 (VAT amount only)", "NPR 50,000"],
+          "correctIndex": 1,
+          "explanation": "Under Nepal Income Tax rules, TDS is calculated on the payment amount excluding VAT (NPR 100,000)."
+        },
+        {
+          "id": "acc-q6",
+          "subject": "Chart Interpretation",
+          "question": "Look at the quarterly expense chart below. Which expense category represents the largest share of Q4 operating costs?",
+          "svgVisual": "<svg viewBox='0 0 360 150' xmlns='http://www.w3.org/2000/svg' style='max-width:360px;background:#f8fafc;border:1px solid #cbd5e1;border-radius:8px;padding:8px'><text x='12' y='20' font-size='12' font-weight='bold' fill='#0f294a'>Q4 Operating Cost Breakdown (NPR in Lakhs)</text><rect x='20' y='40' width='180' height='22' fill='#0f294a' rx='3'/><text x='208' y='55' font-size='11' fill='#0f294a'>Payroll: 18L</text><rect x='20' y='72' width='110' height='22' fill='#15803d' rx='3'/><text x='138' y='87' font-size='11' fill='#15803d'>Rent: 11L</text><rect x='20' y='104' width='70' height='22' fill='#ea580c' rx='3'/><text x='98' y='119' font-size='11' fill='#ea580c'>Utilities: 7L</text></svg>",
+          "options": ["Rent", "Utilities", "Payroll", "Marketing"],
+          "correctIndex": 2,
+          "explanation": "The bar chart shows Payroll at 18 Lakhs, which is higher than Rent (11L) and Utilities (7L)."
+        }
+      ]
+    },
+    {
+      "id": "test-acc-02",
+      "categoryId": "accounting",
+      "title": "Payroll, BRS & Swastik Accounting Set B",
+      "durationMinutes": 10,
+      "passingPercentage": 60,
+      "marksPerQuestion": 2,
+      "published": true,
+      "instructions": "Focused practice set on Bank Reconciliation Statements, Payroll Deductions, and Swastik Accounting.",
+      "questions": [
+        {
+          "id": "acc2-q1",
+          "subject": "Bank Reconciliation",
+          "question": "A cheque issued to a supplier for NPR 25,000 has not yet been presented to the bank for payment. Starting from Cash Book balance, how is this treated in BRS?",
+          "options": ["Added to Cash Book balance", "Deducted from Cash Book balance", "Ignored in BRS", "Recorded as bank charges"],
+          "correctIndex": 0,
+          "explanation": "An unpresented cheque already reduced the Cash Book, so to reconcile up to the higher Pass Book balance, it is added back."
+        },
+        {
+          "id": "acc2-q2",
+          "subject": "Payroll Management",
+          "question": "Under Nepal's Social Security Fund (SSF) contribution framework for formal sector basic salary, what is the combined employer + employee contribution percentage?",
+          "options": ["20% (10% + 10%)", "31% (20% Employer + 11% Employee)", "15% (10% + 5%)", "25% (15% + 10%)"],
+          "correctIndex": 1,
+          "explanation": "Standard SSF contribution is 31% of basic salary: 20% contributed by the employer and 11% contributed by the employee."
+        },
+        {
+          "id": "acc2-q3",
+          "subject": "Accounting Cycle",
+          "question": "Which error will NOT cause a Trial Balance to disagree?",
+          "options": ["Posting only the debit side of a voucher", "Error of complete omission of a transaction", "Casting mistake in the Sales Day Book", "Writing NPR 540 instead of NPR 450 on one side only"],
+          "correctIndex": 1,
+          "explanation": "If a transaction is completely omitted from both debit and credit, both sides remain equal and the Trial Balance still tallies."
+        },
+        {
+          "id": "acc2-q4",
+          "subject": "Swastik & Billing",
+          "question": "Which document is issued to a customer when sold goods are returned and the buyer's receivable balance must be reduced?",
+          "options": ["Debit Note", "Credit Note", "Purchase Order", "Delivery Challan"],
+          "correctIndex": 1,
+          "explanation": "A Credit Note is issued by the seller on Sales Return to credit (reduce) the customer's account."
+        }
+      ]
+    },
+    {
+      "id": "test-basic-comp-01",
+      "categoryId": "basic-computer",
+      "title": "Basic Computer Fundamentals Set A",
+      "durationMinutes": 12,
+      "passingPercentage": 50,
+      "marksPerQuestion": 1,
+      "published": true,
+      "instructions": "Test your knowledge of computer hardware, operating systems, shortcuts, and internet basics.",
+      "questions": [
+        {
+          "id": "bc-q1",
+          "subject": "Hardware",
+          "question": "Which type of memory is volatile and loses its contents when power is turned off?",
+          "options": ["SSD", "ROM", "RAM", "Hard Disk Drive"],
+          "correctIndex": 2,
+          "explanation": "RAM (Random Access Memory) is volatile primary memory; data in RAM is cleared when the computer shuts down."
+        },
+        {
+          "id": "bc-q2",
+          "subject": "Windows Shortcuts",
+          "question": "Which keyboard shortcut permanently deletes a selected file in Windows without sending it to the Recycle Bin?",
+          "options": ["Ctrl + D", "Shift + Delete", "Alt + Delete", "Ctrl + Shift + X"],
+          "correctIndex": 1,
+          "explanation": "Shift + Delete bypasses the Recycle Bin and permanently removes the file after confirmation."
+        },
+        {
+          "id": "bc-q3",
+          "subject": "Networking & Internet",
+          "question": "What does 'HTTPS' stand for in web browser addresses?",
+          "options": ["HyperText Transfer Protocol Secure", "High Transfer Text Process System", "Hyperlink Terminal Transport Protocol", "Host Transfer Text Protocol Standard"],
+          "correctIndex": 0,
+          "explanation": "HTTPS stands for HyperText Transfer Protocol Secure, encrypting communication between browser and server via TLS."
+        },
+        {
+          "id": "bc-q4",
+          "subject": "Storage Units",
+          "question": "How many Megabytes (MB) are in 1 Gigabyte (GB) in standard binary (IEC/computer memory) convention?",
+          "options": ["100 MB", "512 MB", "1024 MB", "2048 MB"],
+          "correctIndex": 2,
+          "explanation": "In binary memory sizing, 1 GiB/GB = 1024 MB."
+        },
+        {
+          "id": "bc-q5",
+          "subject": "Cyber Safety",
+          "question": "Receiving an urgent email pretending to be your bank asking you to click a link and enter your password is an example of:",
+          "options": ["Defragmentation", "Phishing", "Compilation", "Encryption"],
+          "correctIndex": 1,
+          "explanation": "Phishing is a social engineering attack using fake messages to steal credentials or sensitive information."
+        }
+      ]
+    },
+    {
+      "id": "test-adv-excel-01",
+      "categoryId": "advanced-excel",
+      "title": "Advanced Excel Formulas & PivotTables",
+      "durationMinutes": 15,
+      "passingPercentage": 60,
+      "marksPerQuestion": 2,
+      "published": true,
+      "instructions": "Evaluate your readiness in lookup formulas, conditional aggregation, PivotTables, and Power Query.",
+      "questions": [
+        {
+          "id": "ex-q1",
+          "subject": "Lookup Functions",
+          "question": "Unlike VLOOKUP, which modern Excel function can look up values both to the left and right and includes a built-in 'if_not_found' argument?",
+          "options": ["HLOOKUP", "XLOOKUP", "CONCAT", "SUMPRODUCT"],
+          "correctIndex": 1,
+          "explanation": "XLOOKUP searches any direction (left, right, up, down) and accepts an optional 4th argument for missing values without needing IFERROR."
+        },
+        {
+          "id": "ex-q2",
+          "subject": "Cell Referencing",
+          "question": "In an Excel formula, what does '$B$5' represent?",
+          "options": ["Relative reference", "Mixed reference (column locked only)", "Absolute reference (both column B and row 5 locked)", "Currency format"],
+          "correctIndex": 2,
+          "explanation": "Dollar signs before both column and row ($B$5) create an absolute reference that stays fixed when copied."
+        },
+        {
+          "id": "ex-q3",
+          "subject": "Conditional Aggregation",
+          "question": "Which formula sums values in C2:C100 only where A2:A100 equals 'Butwal' AND B2:B100 is greater than 5000?",
+          "options": [
+            "=SUMIF(C2:C100, A2:A100='Butwal', B2:B100>5000)",
+            "=SUMIFS(C2:C100, A2:A100, \"Butwal\", B2:B100, \">5000\")",
+            "=COUNTIFS(C2:C100, A2:A100, \"Butwal\")",
+            "=IFSUM(A2:A100, \"Butwal\", C2:C100)"
+          ],
+          "correctIndex": 1,
+          "explanation": "SUMIFS takes the sum_range first, followed by pairs of criteria_range and criteria."
+        },
+        {
+          "id": "ex-q4",
+          "subject": "PivotTables",
+          "question": "Which PivotTable feature allows users to visually filter multiple PivotTables on a dashboard with clickable buttons?",
+          "options": ["Goal Seek", "Slicer", "Flash Fill", "Subtotal"],
+          "correctIndex": 1,
+          "explanation": "Slicers provide interactive filter buttons that can be connected to multiple PivotTables and PivotCharts simultaneously."
+        },
+        {
+          "id": "ex-q5",
+          "subject": "Power Query",
+          "question": "What is Power Query (Get & Transform) primarily used for in Advanced Excel?",
+          "options": ["Designing 3D animations", "Connecting, cleaning, shaping, and combining data from multiple sources automatically", "Sending bulk emails from Outlook", "Password protecting VBA modules"],
+          "correctIndex": 1,
+          "explanation": "Power Query is Excel's ETL (Extract, Transform, Load) engine for automated data cleaning and consolidation."
+        }
+      ]
+    },
+    {
+      "id": "test-office-01",
+      "categoryId": "ms-office",
+      "title": "Microsoft Office Suite (Word, Excel, PPT, Access)",
+      "durationMinutes": 12,
+      "passingPercentage": 55,
+      "marksPerQuestion": 1,
+      "published": true,
+      "instructions": "Combined assessment across MS Word, Excel, PowerPoint, and Access.",
+      "questions": [
+        {
+          "id": "off-q1",
+          "subject": "MS Word",
+          "question": "Which MS Word feature lets you generate 200 personalized offer letters from a single letter template and an Excel contact list?",
+          "options": ["Track Changes", "Mail Merge", "Macro Recorder", "Drop Cap"],
+          "correctIndex": 1,
+          "explanation": "Mail Merge connects a Word template to a data source (such as Excel or Access) to produce personalized letters, emails, or labels."
+        },
+        {
+          "id": "off-q2",
+          "subject": "MS PowerPoint",
+          "question": "To add your company logo consistently to the corner of every slide in a presentation at once, you should edit the:",
+          "options": ["Notes Page", "Slide Master", "Reading View", "Animation Pane"],
+          "correctIndex": 1,
+          "explanation": "Changes made to the Slide Master propagate across all linked slide layouts automatically."
+        },
+        {
+          "id": "off-q3",
+          "subject": "MS Access",
+          "question": "In Microsoft Access, what uniquely identifies each record in a database table?",
+          "options": ["Foreign Key", "Primary Key", "Caption", "Input Mask"],
+          "correctIndex": 1,
+          "explanation": "A Primary Key uniquely identifies every row in a table and cannot contain duplicate or null values."
+        },
+        {
+          "id": "off-q4",
+          "subject": "MS Excel",
+          "question": "Which shortcut inserts the current date as a static value into an active Excel cell?",
+          "options": ["Ctrl + ;", "Ctrl + Shift + ;", "Alt + D", "F9"],
+          "correctIndex": 0,
+          "explanation": "Ctrl + ; inserts the current date; Ctrl + Shift + ; inserts the current time."
+        }
+      ]
+    },
+    {
+      "id": "test-kr-eps-01",
+      "categoryId": "korean-eps",
+      "title": "EPS-TOPIK Standard Vocabulary & Grammar Set 1",
+      "durationMinutes": 15,
+      "passingPercentage": 60,
+      "marksPerQuestion": 2,
+      "published": true,
+      "instructions": "Practice test modeled on EPS-TOPIK Standard Textbook vocabulary, grammar particles, and workplace notices. Not an official HRD Korea exam.",
+      "questions": [
+        {
+          "id": "kre-q1",
+          "subject": "EPS Vocabulary",
+          "question": "Choose the correct English meaning of the Korean workplace word: 'ì•ˆì „ëª¨ (Anjeonmo)'.",
+          "options": ["Safety shoes", "Safety helmet", "Earplugs", "Welding mask"],
+          "correctIndex": 1,
+          "explanation": "ì•ˆì „ëª¨ (Anjeonmo) means 'safety helmet'. Safety shoes are ì•ˆì „í™”, earplugs are ê·€ë§ˆê°œ."
+        },
+        {
+          "id": "kre-q2",
+          "subject": "Korean Grammar",
+          "question": "Fill in the blank: ì €ëŠ” ë‚´ì¼ ì¹œêµ¬ë¥¼ _______ ì‹œìž¥ì— ê°ˆ ê±°ì˜ˆìš”. (I will go to the market to meet a friend tomorrow.)",
+          "options": ["ë§Œë‚˜ëŸ¬", "ë§Œë‚˜ê³ ", "ë§Œë‚˜ì§€ë§Œ", "ë§Œë‚˜ì„œ"],
+          "correctIndex": 0,
+          "explanation": "'-(ìœ¼)ëŸ¬ ê°€ë‹¤/ì˜¤ë‹¤' expresses purpose of movement ('go/come in order to do...')."
+        },
+        {
+          "id": "kre-q3",
+          "subject": "Workplace Sign",
+          "svgVisual": "<svg viewBox='0 0 240 120' xmlns='http://www.w3.org/2000/svg' style='max-width:240px;background:#fff7ed;border:2px solid #ea580c;border-radius:8px'><rect x='12' y='12' width='216' height='96' fill='none' stroke='#ea580c' stroke-width='2' rx='6'/><text x='120' y='52' text-anchor='middle' font-size='22' font-weight='bold' fill='#9a3412'>ê¸ˆì—°</text><text x='120' y='82' text-anchor='middle' font-size='13' fill='#334155'>ì´ê³³ì—ì„œëŠ” ë‹´ë°°ë¥¼ í”¼ìš°ì§€ ë§ˆì„¸ìš”.</text></svg>",
+          "question": "What does the workplace sign above ('ê¸ˆì—°') instruct workers to do?",
+          "options": ["Do not enter", "Do not smoke here", "Wear safety gloves", "Keep quiet"],
+          "correctIndex": 1,
+          "explanation": "ê¸ˆì—° (Geumyeon) means 'No Smoking' (ë‹´ë°°ë¥¼ í”¼ìš°ì§€ ë§ˆì„¸ìš” = Do not smoke)."
+        },
+        {
+          "id": "kre-q4",
+          "subject": "Honorifics & Numbers",
+          "question": "Which native Korean counter is used when counting people (e.g., ì„¸ ___ = 3 people)?",
+          "options": ["ê¶Œ (gwon)", "ê°œ (gae)", "ëª… (myeong)", "ë§ˆë¦¬ (mari)"],
+          "correctIndex": 2,
+          "explanation": "ëª… (myeong) or ë¶„ (bun, honorific) is used for counting people. ê¶Œ is for books, ë§ˆë¦¬ for animals."
+        },
+        {
+          "id": "kre-q5",
+          "subject": "Reading Comprehension",
+          "question": "Read: 'ê³µìž¥ ì•ˆì—ì„œëŠ” ìž‘ì—…ë³µì„ ê¼­ ìž…ì–´ì•¼ í•©ë‹ˆë‹¤.' What is required inside the factory?",
+          "options": ["Eating lunch inside", "Wearing work uniform", "Turning off the fan", "Calling the supervisor"],
+          "correctIndex": 1,
+          "explanation": "ìž‘ì—…ë³µ (work clothes/uniform) + ê¼­ ìž…ì–´ì•¼ í•©ë‹ˆë‹¤ (must wear)."
+        }
+      ]
+    },
+    {
+      "id": "test-kr-ubt-01",
+      "categoryId": "korean-ubt",
+      "title": "Korean UBT Listening & Reading Simulation",
+      "durationMinutes": 15,
+      "passingPercentage": 65,
+      "marksPerQuestion": 2,
+      "published": true,
+      "instructions": "Includes interactive audio listening questions (click 'Play Listening Audio') and UBT-style reading items. For offline audio file uploads, admins can attach MP3/WAV files.",
+      "questions": [
+        {
+          "id": "krubt-q1",
+          "subject": "UBT Listening",
+          "audioText": "ì•ˆë…•í•˜ì„¸ìš”. ì €ëŠ” ë„¤íŒ”ì—ì„œ ì˜¨ ìˆ˜ë§Œìž…ë‹ˆë‹¤. ê³µìž¥ì—ì„œ ì¼í•©ë‹ˆë‹¤.",
+          "audioLang": "ko-KR",
+          "audioLabel": "Track 01 - Self Introduction Dialogue",
+          "question": "Listen to the audio carefully. Where is the speaker from and what do they do?",
+          "options": [
+            "From Nepal, works in a factory",
+            "From Korea, teaches at a school",
+            "From Nepal, works at a hospital",
+            "From Vietnam, works on a farm"
+          ],
+          "correctIndex": 0,
+          "explanation": "The audio says: 'ì €ëŠ” ë„¤íŒ”ì—ì„œ ì˜¨ ìˆ˜ë§Œìž…ë‹ˆë‹¤. ê³µìž¥ì—ì„œ ì¼í•©ë‹ˆë‹¤.' (I am Suman from Nepal. I work in a factory.)"
+        },
+        {
+          "id": "krubt-q2",
+          "subject": "UBT Listening",
+          "audioText": "ë‚´ì¼ ì˜¤ì „ ì•„í™‰ ì‹œì— ì•ˆì „ êµìœ¡ì´ ìžˆìŠµë‹ˆë‹¤. ëŠ¦ì§€ ë§ˆì„¸ìš”.",
+          "audioLang": "ko-KR",
+          "audioLabel": "Track 02 - Workplace Announcement",
+          "question": "Listen to the announcement. What happens tomorrow at 9:00 AM?",
+          "options": ["Salary payment", "Safety training", "Machine repair", "Health checkup"],
+          "correctIndex": 1,
+          "explanation": "'ì•ˆì „ êµìœ¡' means safety training/education, scheduled at ì˜¤ì „ ì•„í™‰ ì‹œ (9:00 AM)."
+        },
+        {
+          "id": "krubt-q3",
+          "subject": "UBT Reading",
+          "question": "Choose the word that fits best: 'ê¸°ê³„ì— ì†ì´ ë¼ì¼ ìˆ˜ ìžˆìœ¼ë‹ˆê¹Œ _______ì„/ë¥¼ ì¡°ì‹¬í•˜ì„¸ìš”.'",
+          "options": ["ì‚¬ê³  (accident)", "ì‹ì‚¬ (meal)", "íœ´ê°€ (vacation)", "ì›”ê¸‰ (salary)"],
+          "correctIndex": 0,
+          "explanation": "'Be careful of accidents (ì‚¬ê³ ) because your hand could get caught in the machine.'"
+        },
+        {
+          "id": "krubt-q4",
+          "subject": "UBT Reading",
+          "question": "Select the opposite (ë°˜ëŒ€ë§) of 'ì¶œê·¼í•˜ë‹¤' (to go to work):",
+          "options": ["í‡´ê·¼í•˜ë‹¤", "ì¶œìž¥ê°€ë‹¤", "ì•¼ê·¼í•˜ë‹¤", "ê²°ê·¼í•˜ë‹¤"],
+          "correctIndex": 0,
+          "explanation": "ì¶œê·¼í•˜ë‹¤ (clock in / go to work) is the opposite of í‡´ê·¼í•˜ë‹¤ (leave work / clock out)."
+        }
+      ]
+    },
+    {
+      "id": "test-de-a1-01",
+      "categoryId": "german-a1",
+      "title": "German A1 (Start Deutsch 1) Practice Set",
+      "durationMinutes": 12,
+      "passingPercentage": 60,
+      "marksPerQuestion": 2,
+      "published": true,
+      "instructions": "Covers German A1 articles, verbs, everyday communication, and HÃ¶ren listening practice.",
+      "questions": [
+        {
+          "id": "dea1-q1",
+          "subject": "A1 Listening (HÃ¶ren)",
+          "audioText": "Guten Tag! Mein Name ist Anna und ich wohne in MÃ¼nchen. Ich lerne Deutsch.",
+          "audioLang": "de-DE",
+          "audioLabel": "A1 HÃ¶ren Track 01",
+          "question": "Listen to the German audio. Where does Anna live?",
+          "options": ["Berlin", "MÃ¼nchen", "Hamburg", "Wien"],
+          "correctIndex": 1,
+          "explanation": "Anna says: 'ich wohne in MÃ¼nchen' (I live in Munich)."
+        },
+        {
+          "id": "dea1-q2",
+          "subject": "A1 Grammar",
+          "question": "Choose the correct verb conjugation: 'Wir _______ aus Nepal.' (We come from Nepal.)",
+          "options": ["komme", "kommst", "kommt", "kommen"],
+          "correctIndex": 3,
+          "explanation": "With the plural pronoun 'wir' (we), regular verbs take the '-en' ending: wir kommen."
+        },
+        {
+          "id": "dea1-q3",
+          "subject": "A1 Articles",
+          "question": "Fill in the Accusative indefinite article: 'Ich brauche _______ Stift.' (masculine: der Stift)",
+          "options": ["ein", "eine", "einen", "einem"],
+          "correctIndex": 2,
+          "explanation": "'brauchen' takes the Accusative case. Masculine 'ein' changes to 'einen' in Accusative."
+        },
+        {
+          "id": "dea1-q4",
+          "subject": "A1 Vocabulary",
+          "question": "What is the correct time expression for '07:30' in colloquial German?",
+          "options": ["halb sieben", "halb acht", "viertel nach sieben", "viertel vor acht"],
+          "correctIndex": 1,
+          "explanation": "In German, 'halb acht' literally means half toward eight, which is 7:30."
+        }
+      ]
+    },
+    {
+      "id": "test-de-a2-01",
+      "categoryId": "german-a2",
+      "title": "German A2 Grammar & Comprehension Set",
+      "durationMinutes": 12,
+      "passingPercentage": 60,
+      "marksPerQuestion": 2,
+      "published": true,
+      "instructions": "Tests Perfekt tense, Dative prepositions, and subordinate clauses for Goethe A2 preparation.",
+      "questions": [
+        {
+          "id": "dea2-q1",
+          "subject": "A2 Past Tense (Perfekt)",
+          "question": "Choose the correct auxiliary verb: 'Gestern _______ ich mit dem Bus nach Butwal gefahren.'",
+          "options": ["habe", "bin", "war", "werde"],
+          "correctIndex": 1,
+          "explanation": "Verbs of movement/change of location like 'fahren' form Perfekt with 'sein' (ich bin gefahren)."
+        },
+        {
+          "id": "dea2-q2",
+          "subject": "A2 Subordinate Clause",
+          "question": "Complete the sentence correctly: 'Ich lerne Deutsch, weil ich in Deutschland _______.'",
+          "options": ["arbeiten mÃ¶chte", "mÃ¶chte arbeiten", "arbeite mÃ¶chte", "will arbeite"],
+          "correctIndex": 0,
+          "explanation": "In a 'weil' subordinate clause, the conjugated modal verb ('mÃ¶chte') moves to the very end after the infinitive ('arbeiten')."
+        },
+        {
+          "id": "dea2-q3",
+          "subject": "A2 Dative Prepositions",
+          "question": "Fill in the blank: 'Ich fahre jeden Tag mit _______ Fahrrad zur Schule.' (das Fahrrad)",
+          "options": ["der", "den", "dem", "das"],
+          "correctIndex": 2,
+          "explanation": "'mit' always takes Dative. Neuter 'das' becomes 'dem' in Dative."
+        }
+      ]
+    },
+    {
+      "id": "test-de-b1-01",
+      "categoryId": "german-b1",
+      "title": "German B1 (Ausbildung & Goethe B1) Set",
+      "durationMinutes": 15,
+      "passingPercentage": 60,
+      "marksPerQuestion": 2,
+      "published": true,
+      "instructions": "Designed for Goethe B1 & German Ausbildung candidates covering Konjunktiv II, passive voice, and connectors.",
+      "questions": [
+        {
+          "id": "deb1-q1",
+          "subject": "B1 Konjunktiv II",
+          "question": "Which sentence expresses a polite request at B1 level?",
+          "options": [
+            "Geben Sie mir das Formular!",
+            "KÃ¶nnten Sie mir bitte das Formular geben?",
+            "Sie geben mir das Formular.",
+            "Ich habe das Formular gegeben."
+          ],
+          "correctIndex": 1,
+          "explanation": "'KÃ¶nnten Sie... bitte...' uses Konjunktiv II for polite formal requests."
+        },
+        {
+          "id": "deb1-q2",
+          "subject": "B1 Passive Voice",
+          "question": "Convert to Present Passive (Vorgangspassiv): 'Der Arzt untersucht den Patienten.'",
+          "options": [
+            "Der Patient wird vom Arzt untersucht.",
+            "Der Patient hat vom Arzt untersucht.",
+            "Der Patient war vom Arzt untersuchen.",
+            "Der Patient wurde untersucht haben."
+          ],
+          "correctIndex": 0,
+          "explanation": "Present Passive uses 'werden' (wird) + Partizip II (untersucht)."
+        },
+        {
+          "id": "deb1-q3",
+          "subject": "B1 Connectors",
+          "question": "Choose the right connector for contrast: '_______ des schlechten Wetters gingen wir spazieren.'",
+          "options": ["Wegen", "Trotz", "Obwohl", "Deshalb"],
+          "correctIndex": 1,
+          "explanation": "'Trotz' (despite) is a Genitive preposition meaning 'in spite of' (Trotz des schlechten Wetters)."
+        }
+      ]
+    },
+    {
+      "id": "test-de-b2-01",
+      "categoryId": "german-b2",
+      "title": "German B2 Upper-Intermediate Practice Set",
+      "durationMinutes": 15,
+      "passingPercentage": 60,
+      "marksPerQuestion": 2,
+      "published": true,
+      "instructions": "Upper-intermediate workplace, academic connectors, and nominalization exercises.",
+      "questions": [
+        {
+          "id": "deb2-q1",
+          "subject": "B2 Zweiteilige Konnektoren",
+          "question": "Complete: '_______ mehr man Ã¼bt, _______ sicherer spricht man Deutsch.'",
+          "options": ["Sowohl ... als auch", "Je ... desto", "Entweder ... oder", "Weder ... noch"],
+          "correctIndex": 1,
+          "explanation": "'Je + comparative ..., desto + comparative ...' means 'The more..., the more...'."
+        },
+        {
+          "id": "deb2-q2",
+          "subject": "B2 Prepositional Phrases",
+          "question": "Which phrase correctly expresses 'with regard to / concerning' in formal business German?",
+          "options": ["im Hinblick auf (+ Akk)", "anhand (+ Gen)", "statt (+ Gen)", "mangels (+ Gen)"],
+          "correctIndex": 0,
+          "explanation": "'im Hinblick auf' means 'with regard to / considering'."
+        },
+        {
+          "id": "deb2-q3",
+          "subject": "B2 Partizipialattribut",
+          "question": "Meaning of: 'die von der Firma entwickelten SoftwarelÃ¶sungen'",
+          "options": [
+            "the software solutions that will develop the company",
+            "the software solutions developed by the company",
+            "the company that wants software solutions",
+            "software solutions without a company"
+          ],
+          "correctIndex": 1,
+          "explanation": "Extended Partizip II attribute ('entwickelten') expresses passive completed action: 'developed by the company'."
+        }
+      ]
+    },
+    {
+      "id": "test-gk-iq-01",
+      "categoryId": "gk-iq",
+      "title": "Nepal General Knowledge & Logical IQ Set A",
+      "durationMinutes": 12,
+      "passingPercentage": 50,
+      "marksPerQuestion": 2,
+      "published": true,
+      "instructions": "Practice test covering Nepal geography, Lumbini Province facts, numerical series, and logical reasoning.",
+      "questions": [
+        {
+          "id": "gkiq-q1",
+          "subject": "Nepal GK",
+          "question": "In which district and province of Nepal is Butwal (Milanchowk) located?",
+          "options": [
+            "Kaski, Gandaki Province",
+            "Rupandehi, Lumbini Province",
+            "Morang, Koshi Province",
+            "Chitwan, Bagmati Province"
+          ],
+          "correctIndex": 1,
+          "explanation": "Butwal is a major commercial and educational hub in Rupandehi District, Lumbini Province."
+        },
+        {
+          "id": "gkiq-q2",
+          "subject": "Number Series IQ",
+          "question": "Find the next number in the series: 3, 7, 15, 31, 63, ?",
+          "options": ["95", "115", "127", "131"],
+          "correctIndex": 2,
+          "explanation": "Each term is (previous Ã— 2) + 1: 63 Ã— 2 + 1 = 127."
+        },
+        {
+          "id": "gkiq-q3",
+          "subject": "Visual Pattern IQ",
+          "svgVisual": "<svg viewBox='0 0 320 90' xmlns='http://www.w3.org/2000/svg' style='max-width:320px;background:#f8fafc;border:1px solid #cbd5e1;border-radius:8px'><rect x='15' y='15' width='60' height='60' fill='#fff' stroke='#0f294a' stroke-width='2'/><text x='45' y='52' text-anchor='middle' font-weight='bold' fill='#0f294a'>2 | 6</text><rect x='90' y='15' width='60' height='60' fill='#fff' stroke='#0f294a' stroke-width='2'/><text x='120' y='52' text-anchor='middle' font-weight='bold' fill='#0f294a'>3 | 12</text><rect x='165' y='15' width='60' height='60' fill='#fff' stroke='#0f294a' stroke-width='2'/><text x='195' y='52' text-anchor='middle' font-weight='bold' fill='#0f294a'>4 | 20</text><rect x='240' y='15' width='60' height='60' fill='#fff7ed' stroke='#ea580c' stroke-width='2'/><text x='270' y='52' text-anchor='middle' font-weight='bold' fill='#ea580c'>5 | ?</text></svg>",
+          "question": "Examine the pattern in the boxes above. What number replaces the question mark?",
+          "options": ["25", "30", "35", "28"],
+          "correctIndex": 1,
+          "explanation": "Rule is n Ã— (n + 1): 2Ã—3=6, 3Ã—4=12, 4Ã—5=20, so 5Ã—6 = 30."
+        },
+        {
+          "id": "gkiq-q4",
+          "subject": "Percentage Aptitude",
+          "question": "A course fee of NPR 12,000 is offered with a 15% early-bird discount. What is the payable fee?",
+          "options": ["NPR 10,000", "NPR 10,200", "NPR 10,500", "NPR 10,800"],
+          "correctIndex": 1,
+          "explanation": "15% of 12,000 = 1,800. 12,000 - 1,800 = NPR 10,200."
+        }
+      ]
+    }
+  ],
+  "sampleLeaderboard": [
+    { "name": "Prakash Gurung", "category": "Korean UBT", "score": 95, "date": "2026-12-02" },
+    { "name": "Suman Thapa", "category": "Accounting", "score": 92, "date": "2026-12-03" },
+    { "name": "Anjali Sharma", "category": "German B1", "score": 90, "date": "2026-12-04" },
+    { "name": "Ramesh Bhandari", "category": "Advanced Excel", "score": 88, "date": "2026-12-05" }
+  ]
+}
+

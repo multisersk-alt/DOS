@@ -1,0 +1,491 @@
+﻿{
+  "accounting": {
+    "id": "nfrs-accounting",
+    "slug": "nfrs-professional-accounting",
+    "title": "NFRS Based Professional Accounting Training",
+    "category": "Professional Accounting",
+    "featured": true,
+    "duration": "3 Months (90 Hours)",
+    "schedule": "Morning (7:00 AM - 8:30 AM), Day (11:00 AM - 12:30 PM), Evening (5:00 PM - 6:30 PM)",
+    "admissionStatus": "Admissions Open - New Batch Starting Sunday",
+    "mode": "Practical Lab + Real Business Voucher Simulation",
+    "image": "assets/images/accounting-lab.jpg",
+    "overview": "A comprehensive, industry-aligned practical accounting program designed according to Nepal Financial Reporting Standards (NFRS), Inland Revenue Department (IRD) tax compliance rules, and real-world accounting software workflows used across Nepal's corporate, trading, manufacturing, and service sectors.",
+    "outcomes": [
+      "Maintain complete manual and computerized books of accounts from journal entries to NFRS financial statements.",
+      "Operate Tally Prime and Swastik Accounting Software confidently for billing, inventory, VAT, and reporting.",
+      "Prepare and reconcile VAT returns, TDS/eTDS filings, payroll sheets, and income tax compliance summaries.",
+      "Build automated financial dashboards, MIS reports, and audit schedules in Advanced Microsoft Excel.",
+      "Leverage modern AI tools responsibly for accounting productivity, documentation, and interview readiness."
+    ],
+    "modules": [
+      {
+        "number": 1,
+        "title": "Accounting Fundamentals and Manual Accounting",
+        "topics": "Double-entry system, golden rules of accounting, GAAP & NFRS framework, voucher preparation, cash book, and petty cash management."
+      },
+      {
+        "number": 2,
+        "title": "Complete Accounting Cycle",
+        "topics": "Journalizing, ledger posting, trial balance, bank reconciliation statements (BRS), depreciation, provisions, and final accounts."
+      },
+      {
+        "number": 3,
+        "title": "Tally Prime Software",
+        "topics": "Company creation, chart of accounts, inventory & godown management, VAT billing, credit/debit notes, BRS, and statutory reports."
+      },
+      {
+        "number": 4,
+        "title": "Swastik Accounting Software",
+        "topics": "Nepali billing standards, multi-branch vouchers, IRD-compliant sales/purchase registers, fiscal year closing, and audit trails."
+      },
+      {
+        "number": 5,
+        "title": "Advanced Microsoft Excel",
+        "topics": "XLOOKUP/VLOOKUP, SUMIFS, PivotTables, Power Query basics, aging schedules, reconciliation formulas, and MIS dashboards."
+      },
+      {
+        "number": 6,
+        "title": "Microsoft Word and Office Applications",
+        "topics": "Official business letters, audit memos, financial report formatting, mail merge, and professional client presentations."
+      },
+      {
+        "number": 7,
+        "title": "PAN, VAT and Taxation",
+        "topics": "PAN & VAT registration process, VAT threshold, taxable vs exempt supplies, input tax credit, and monthly/trimester VAT return prep."
+      },
+      {
+        "number": 8,
+        "title": "TDS and eTDS",
+        "topics": "TDS rates under Nepal Income Tax Act, vendor/rent/salary TDS deductions, IRD eTDS portal workflow, and verification."
+      },
+      {
+        "number": 9,
+        "title": "Payroll Management",
+        "topics": "Salary structure, SSF/CIT/PF deductions, progressive income tax slab calculation, payslips, and payroll journals."
+      },
+      {
+        "number": 10,
+        "title": "Tax Filing and Compliance",
+        "topics": "D01, D02, D03 income tax concepts, advance tax installments, tax clearance preparation, and statutory compliance calendar."
+      },
+      {
+        "number": 11,
+        "title": "Financial Reporting",
+        "topics": "NFRS Statement of Financial Position, Statement of Profit or Loss, Cash Flow Statement, and Notes to Accounts."
+      },
+      {
+        "number": 12,
+        "title": "AI Tools for Professional Accountants",
+        "topics": "Using AI assistants for Excel formula generation, financial summary drafting, voucher audit checklists, and data cleanup."
+      },
+      {
+        "number": 13,
+        "title": "CV Writing and Interview Preparation",
+        "topics": "ATS-friendly accounting CV crafting, practical technical test prep, mock interviews, and job placement guidance."
+      }
+    ],
+    "tracks": {
+      "jobSeekers": [
+        "100% practical voucher-to-balance-sheet lab sessions",
+        "Hands-on Tally Prime, Swastik & IRD e-filing simulation",
+        "Mock technical tests & interview coaching for Butwal/Nepal employers",
+        "Dedicated Job Portal referrals & CV review"
+      ],
+      "businessOwners": [
+        "Read & verify Profit & Loss, Cash Flow, and Receivable reports",
+        "Understand VAT, TDS, and tax compliance deadlines to avoid penalties",
+        "Set up internal cash, stock, and billing controls for your business",
+        "Flexible morning/evening batches tailored for entrepreneurs"
+      ]
+    }
+  },
+  "computerCourses": [
+    {
+      "id": "basic-computer",
+      "title": "Basic Computer Course",
+      "category": "Computer Training",
+      "featured": false,
+      "duration": "6 Weeks",
+      "schedule": "Morning, Day & Evening Batches",
+      "admissionStatus": "Admissions Open",
+      "level": "Beginner",
+      "image": "assets/images/computer-ai-class.svg",
+      "description": "Build complete confidence in computer hardware, Windows OS, Nepali/English typing, file management, internet safety, email etiquette, and essential office applications.",
+      "outcomes": [
+        "Operate Windows PCs, printers, and cloud storage smoothly.",
+        "Achieve accurate English & Nepali (Preeti/Unicode) typing speed.",
+        "Create clean documents, basic spreadsheets, and official emails."
+      ],
+      "syllabus": [
+        "Computer Fundamentals, Hardware & Operating System Basics",
+        "File & Folder Organization, Cloud Backup (Google Drive)",
+        "English & Nepali Typing Mastery",
+        "Microsoft Word, Excel & PowerPoint Essentials",
+        "Internet Browsing, Official Email & Cyber Hygiene"
+      ]
+    },
+    {
+      "id": "advanced-computer",
+      "title": "Advanced Computer Course",
+      "category": "Computer Training",
+      "featured": true,
+      "duration": "3 Months",
+      "schedule": "Morning & Afternoon Batches",
+      "admissionStatus": "Admissions Open",
+      "level": "Intermediate",
+      "image": "assets/images/computer-ai-class.svg",
+      "description": "Comprehensive office automation, advanced MS Office suite, database management, digital productivity, hardware troubleshooting, and AI-assisted office workflows.",
+      "outcomes": [
+        "Manage complete corporate documentation, spreadsheets, and databases.",
+        "Automate repetitive office workflows using templates and formulas.",
+        "Troubleshoot common software, network, and peripheral issues."
+      ],
+      "syllabus": [
+        "Advanced Microsoft Word & Document Automation",
+        "Advanced Excel Formulas, PivotTables & Dashboards",
+        "Professional PowerPoint & Presentation Design",
+        "Microsoft Access Relational Databases",
+        "AI Tools for Office Efficiency & Cloud Collaboration"
+      ]
+    },
+    {
+      "id": "ms-word",
+      "title": "Microsoft Word",
+      "category": "Computer Training",
+      "featured": false,
+      "duration": "3 Weeks",
+      "schedule": "Flexible Daily 1-Hour Slots",
+      "admissionStatus": "Admissions Open",
+      "level": "Beginner to Intermediate",
+      "image": "assets/images/computer-ai-class.svg",
+      "description": "Master professional document formatting, corporate reports, thesis/proposal layouts, styles, table of contents, citations, and automated mail merge.",
+      "outcomes": [
+        "Format multi-page corporate proposals, manuals, and official Nepali/English letters.",
+        "Use Styles, Section Breaks, Headers/Footers, and automated TOCs.",
+        "Execute bulk Mail Merge for certificates, letters, and labels."
+      ],
+      "syllabus": [
+        "Typography, Styles & Corporate Branding Templates",
+        "Page Setup, Section Breaks, Headers, Footers & Watermarks",
+        "Complex Tables, SmartArt, Charts & Cross-References",
+        "Mail Merge, Envelopes, Labels & Track Changes Review"
+      ]
+    },
+    {
+      "id": "ms-excel",
+      "title": "Microsoft Excel",
+      "category": "Computer Training",
+      "featured": false,
+      "duration": "4 Weeks",
+      "schedule": "Morning & Evening Batches",
+      "admissionStatus": "Admissions Open",
+      "level": "Beginner to Intermediate",
+      "image": "assets/images/accounting-lab.jpg",
+      "description": "Learn structured spreadsheet design, essential formulas, data cleaning, sorting/filtering, conditional formatting, charts, and print-ready reporting.",
+      "outcomes": [
+        "Build error-free calculation sheets for office, sales, and inventory.",
+        "Apply SUM, AVERAGE, IF, COUNTIF, SUMIF, and basic lookup functions.",
+        "Visualize data with clean charts and conditional formatting."
+      ],
+      "syllabus": [
+        "Workbook Architecture, Cell Referencing & Formatting",
+        "Core Logical, Text, Date & Math Functions",
+        "Data Validation, Sorting, AutoFilter & Subtotals",
+        "Charts, Conditional Formatting & Page Setup for Printing"
+      ]
+    },
+    {
+      "id": "advanced-excel",
+      "title": "Advanced Excel",
+      "category": "Computer Training",
+      "featured": true,
+      "duration": "6 Weeks",
+      "schedule": "Morning (7:30 AM) & Evening (5:30 PM)",
+      "admissionStatus": "Admissions Open",
+      "level": "Advanced",
+      "image": "assets/images/accounting-lab.jpg",
+      "description": "Master enterprise data analysis with XLOOKUP, INDEX-MATCH, dynamic arrays, PivotTables, Power Query, interactive MIS dashboards, and macro automation.",
+      "outcomes": [
+        "Analyze thousands of rows instantaneously using PivotTables & Slicers.",
+        "Combine multi-sheet data cleanly with Power Query & lookup formulas.",
+        "Design executive-ready KPI dashboards for finance, HR, and sales."
+      ],
+      "syllabus": [
+        "Nested IFs, IFS, SUMIFS, COUNTIFS & Dynamic Array Formulas",
+        "VLOOKUP, XLOOKUP, INDEX-MATCH & Error Handling",
+        "PivotTables, PivotCharts, Slicers & Calculated Fields",
+        "Data Cleaning & Transformation with Power Query",
+        "Interactive MIS Dashboards & Intro to VBA Macros"
+      ]
+    },
+    {
+      "id": "ms-powerpoint",
+      "title": "Microsoft PowerPoint",
+      "category": "Computer Training",
+      "featured": false,
+      "duration": "2 Weeks",
+      "schedule": "Flexible Batches",
+      "admissionStatus": "Admissions Open",
+      "level": "All Levels",
+      "image": "assets/images/hero-training.svg",
+      "description": "Design persuasive corporate pitch decks, training presentations, and visual reports using Slide Masters, clean typography, infographics, and smooth transitions.",
+      "outcomes": [
+        "Build branded slide decks using Slide Master and custom layouts.",
+        "Convert dense text into clear visual diagrams and charts.",
+        "Deliver confident presentations with Presenter View & export options."
+      ],
+      "syllabus": [
+        "Visual Storytelling & Slide Layout Principles",
+        "Slide Master, Themes, Color Palettes & Typography",
+        "SmartArt, Data Charts, Icons & Clean Animations",
+        "Morph Transitions, Presenter View & PDF/Video Export"
+      ]
+    },
+    {
+      "id": "ms-access",
+      "title": "Microsoft Access",
+      "category": "Computer Training",
+      "featured": false,
+      "duration": "4 Weeks",
+      "schedule": "Day & Evening Batches",
+      "admissionStatus": "Admissions Open",
+      "level": "Intermediate",
+      "image": "assets/images/computer-ai-class.svg",
+      "description": "Design relational desktop databases with normalized tables, primary/foreign keys, SQL queries, custom data-entry forms, and printable management reports.",
+      "outcomes": [
+        "Architect relational databases with proper table relationships.",
+        "Write Select, Parameter, and Action queries for business insights.",
+        "Create user-friendly data entry forms and automated reports."
+      ],
+      "syllabus": [
+        "Relational Database Concepts & Table Normalization",
+        "Relationships, Referential Integrity & Lookup Fields",
+        "Query Design Grid, Expressions & Basic SQL",
+        "Custom Forms, Subforms, Macros & Printable Reports"
+      ]
+    },
+    {
+      "id": "computer-accounting",
+      "title": "Computer Accounting",
+      "category": "Computer Training",
+      "featured": false,
+      "duration": "2 Months",
+      "schedule": "Morning & Day Batches",
+      "admissionStatus": "Admissions Open",
+      "level": "Career Track",
+      "image": "assets/images/accounting-lab.jpg",
+      "description": "Focused computerized bookkeeping training covering Tally Prime, Swastik Accounting Software, VAT billing, stock control, and Excel financial sheets.",
+      "outcomes": [
+        "Record daily sales, purchase, receipt, payment, and journal vouchers.",
+        "Manage multi-item inventory, batches, and VAT invoices.",
+        "Generate Trial Balance, P&L, Balance Sheet, and party statements."
+      ],
+      "syllabus": [
+        "Computerized Accounting Workflow & Chart of Accounts",
+        "Tally Prime Complete Voucher & Inventory Operations",
+        "Swastik Accounting Software Practical Lab",
+        "VAT Registers, Bank Reconciliation & Excel Integration"
+      ]
+    },
+    {
+      "id": "ai-basics",
+      "title": "AI Basics",
+      "category": "Computer Training",
+      "featured": false,
+      "duration": "3 Weeks",
+      "schedule": "Weekend & Evening Batches",
+      "admissionStatus": "Admissions Open",
+      "level": "Beginner",
+      "image": "assets/images/computer-ai-class.svg",
+      "description": "Understand how modern generative AI works, write effective prompts, verify outputs accurately, and use AI safely for learning, writing, and career growth.",
+      "outcomes": [
+        "Explain core AI, LLM, and automation concepts in plain language.",
+        "Write structured prompts for research, summarizing, and drafting.",
+        "Apply data privacy, fact-checking, and ethical AI best practices."
+      ],
+      "syllabus": [
+        "Introduction to Artificial Intelligence & Generative Models",
+        "Prompt Engineering Foundations (Role, Context, Constraints)",
+        "AI for Study Notes, Language Practice & Career Research",
+        "Fact-Checking, Hallucination Awareness & Privacy Safety"
+      ]
+    },
+    {
+      "id": "ai-office",
+      "title": "AI for Office Professionals",
+      "category": "Computer Training",
+      "featured": true,
+      "duration": "4 Weeks",
+      "schedule": "Morning & Evening Batches",
+      "admissionStatus": "Admissions Open",
+      "level": "Intermediate",
+      "image": "assets/images/computer-ai-class.svg",
+      "description": "Supercharge daily office productivity by pairing AI tools with Microsoft Word, Excel, PowerPoint, email communication, meeting minutes, and report drafting.",
+      "outcomes": [
+        "Draft polished business emails, proposals, and SOPs in minutes.",
+        "Generate complex Excel formulas and summarize tabular data with AI.",
+        "Structure executive slide decks and meeting action items faster."
+      ],
+      "syllabus": [
+        "AI-Assisted Business Writing, Emails & Proposal Drafting",
+        "AI + Excel: Formula Generation, Data Cleaning & Insights",
+        "AI + PowerPoint: Storyboarding & Presentation Creation",
+        "Meeting Transcription Summaries, SOPs & Workflow Templates"
+      ]
+    },
+    {
+      "id": "ai-productivity",
+      "title": "AI Tools and Productivity",
+      "category": "Computer Training",
+      "featured": false,
+      "duration": "4 Weeks",
+      "schedule": "Afternoon & Evening Batches",
+      "admissionStatus": "Admissions Open",
+      "level": "All Levels",
+      "image": "assets/images/computer-ai-class.svg",
+      "description": "Hands-on lab exploring practical AI workflows for digital marketing, content planning, spreadsheet automation, visual design, and small business operations.",
+      "outcomes": [
+        "Build repeatable personal and business productivity systems with AI.",
+        "Create social media calendars, graphics, and customer FAQs efficiently.",
+        "Evaluate and choose the right AI tools without subscription bloat."
+      ],
+      "syllabus": [
+        "AI Productivity Ecosystem & Tool Selection Matrix",
+        "Content Creation, Social Media & Marketing Workflows",
+        "Visual & Presentation Tools for Small Businesses",
+        "Personal Knowledge Systems, Task Automation & Capstone Project"
+      ]
+    }
+  ],
+  "korean": {
+    "id": "korean-language",
+    "title": "Korean Language & EPS-TOPIK / UBT Preparation",
+    "category": "Language Training",
+    "featured": true,
+    "duration": "4 to 6 Months (Level-Based)",
+    "schedule": "Morning (6:30 AM, 8:00 AM), Day (11:00 AM, 1:00 PM), Evening (4:30 PM)",
+    "admissionStatus": "Admissions Open - New EPS-TOPIK & UBT Batches",
+    "image": "assets/images/language-class.jpg",
+    "instructor": {
+      "name": "Bishnu Prasad Aryal",
+      "role": "Senior Korean Language & EPS-TOPIK Instructor",
+      "experience": "10+ Years Teaching Experience | Former EPS Korea Returnee & UBT Exam Coach",
+      "bio": "Specializes in Hangul mastery, EPS-TOPIK standard textbook grammar, practical Korean workplace vocabulary, and timed UBT computer/tablet mock test strategies for Nepali candidates."
+    },
+    "programs": [
+      {
+        "title": "Korean Language Basic to Advanced",
+        "desc": "Complete foundation from Hangul consonants/vowels, batchim pronunciation rules, and sentence structure to intermediate workplace Korean.",
+        "duration": "3 Months"
+      },
+      {
+        "title": "EPS-TOPIK Preparation",
+        "desc": "Chapter-by-chapter mastery of the HRD Korea Standard Textbook (Chapters 1-60) with intensive grammar drills and topic reviews.",
+        "duration": "3 Months"
+      },
+      {
+        "title": "UBT Listening & Reading Practice",
+        "desc": "Simulated Ubiquitous-Based Test (UBT) tablet/screen practice covering picture matching, fill-in-the-blanks, notices, and audio dialogues.",
+        "duration": "Ongoing / 6 Weeks Intensive"
+      },
+      {
+        "title": "Model Questions & Mock Examinations",
+        "desc": "Weekly 40-question timed mock tests (20 Reading + 20 Listening) with detailed mistake review and score tracking.",
+        "duration": "Weekly + Online Portal"
+      }
+    ],
+    "studyModules": [
+      "Hangul Alphabet, Pronunciation & Batchim Rules",
+      "Essential EPS Vocabulary (3,000+ Categorized Words)",
+      "Core Korean Grammar Patterns & Honorifics",
+      "UBT Reading Comprehension & Notice Interpretation",
+      "UBT Listening Exercises & Dialogue Speed Drills",
+      "Skill Test & Workplace Safety Culture Orientation",
+      "Free Downloadable Vocabulary & Grammar PDF Materials"
+    ]
+  },
+  "german": {
+    "id": "german-language",
+    "title": "German Language & Goethe Exam / Ausbildung Preparation",
+    "category": "Language Training",
+    "featured": true,
+    "duration": "2 to 2.5 Months per Level (A1 - B2)",
+    "schedule": "Morning (7:00 AM - 9:00 AM), Day (11:30 AM - 1:30 PM), Evening (4:00 PM - 6:00 PM)",
+    "admissionStatus": "Admissions Open - A1, A2 & B1 Fresh Batches",
+    "image": "assets/images/language-class.jpg",
+    "levels": [
+      {
+        "id": "german-a1",
+        "level": "German A1 (Start Deutsch 1)",
+        "duration": "8 Weeks",
+        "schedule": "Morning 7:00 AM & Day 11:30 AM",
+        "admission": "Open - Seats Available",
+        "desc": "Beginner level covering alphabet, pronunciation, everyday greetings, numbers, family, shopping, basic sentence order, and Goethe A1 exam format.",
+        "syllabus": [
+          "Phonetics, Greetings, Numbers & Personal Introductions",
+          "Present Tense Verbs, Separable Verbs & Modal Verbs",
+          "Nominative & Accusative Cases, Articles & Negation",
+          "Goethe A1 Lesen, HÃ¶ren, Schreiben & Sprechen Practice"
+        ]
+      },
+      {
+        "id": "german-a2",
+        "level": "German A2 (Goethe-Zertifikat A2)",
+        "duration": "8 Weeks",
+        "schedule": "Morning 9:00 AM & Evening 4:00 PM",
+        "admission": "Open - New Batch Next Week",
+        "desc": "Elementary fluency for daily routines, travel, workplace conversations, past tense (Perfekt/PrÃ¤teritum), and Dative prepositions.",
+        "syllabus": [
+          "Perfekt & PrÃ¤teritum Past Tenses, Reflexive Verbs",
+          "Dative Case, Two-Way Prepositions & Adjective Endings",
+          "Subordinate Clauses (weil, dass, wenn, obwohl)",
+          "Goethe A2 Exam Simulations & Speaking Partner Drills"
+        ]
+      },
+      {
+        "id": "german-b1",
+        "level": "German B1 (Goethe-Zertifikat B1)",
+        "duration": "10 Weeks",
+        "schedule": "Day 1:30 PM & Evening 5:00 PM",
+        "admission": "Open - Limited Seats",
+        "desc": "Essential requirement for Ausbildung and nursing/technical pathways in Germany. Focuses on independent communication, opinions, and formal writing.",
+        "syllabus": [
+          "Genitive Case, Konjunktiv II & Passive Voice",
+          "Relative Clauses, Infinitive Clauses (um...zu) & Connectors",
+          "Structured Presentations, Debate & Formal Email Writing",
+          "Full 4-Module Goethe B1 Mock Exams & Evaluation"
+        ]
+      },
+      {
+        "id": "german-b2",
+        "level": "German B2 (Upper Intermediate)",
+        "duration": "10 Weeks",
+        "schedule": "Morning 7:30 AM & Afternoon 2:00 PM",
+        "admission": "Open - Assessment Based",
+        "desc": "Advanced fluency for university study, healthcare careers, and professional integration in Germany with complex grammar and academic vocabulary.",
+        "syllabus": [
+          "Nominalization, Participle Attributes & Subjective Modal Verbs",
+          "Academic & Workplace Reading Comprehension",
+          "Persuasive Essays, Argumentation & Formal Statements",
+          "Goethe B2 Modular Exam Strategy & Mock Reviews"
+        ]
+      }
+    ],
+    "guidance": [
+      {
+        "title": "Goethe Examination Preparation",
+        "desc": "Dedicated training for all four modules â€” Lesen (Reading), HÃ¶ren (Listening), Schreiben (Writing), and Sprechen (Speaking) â€” using timed practice papers."
+      },
+      {
+        "title": "Ausbildung Preparation Guidance",
+        "desc": "Orientation on German vocational training (Ausbildung) sectors, German-style Lebenslauf (CV) & Anschreiben formatting, and B1/B2 interview readiness."
+      },
+      {
+        "title": "Student & Career Guidance",
+        "desc": "Transparent counseling on language milestones, document preparation checklists, and career study timelines without misleading visa guarantees."
+      }
+    ]
+  }
+}
+

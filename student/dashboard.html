@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Portal | DOS Multi Services Pvt. Ltd.</title>
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="../assets/css/responsive.css">
+  <link rel="stylesheet" href="../assets/css/admin.css">
+</head>
+<body data-page="student-portal">
+  <!-- Auth Gate (Production REST API + Static Preview Option) -->
+  <section id="studentAuthGate" class="section" style="min-height:100vh;display:flex;align-items:center;background:var(--slate-50);">
+    <div class="container" style="max-width:480px;">
+      <div class="card card-static">
+        <div class="flex-between mb-3">
+          <a href="../index.html" class="brand-logo-link">
+            <div class="brand-logo-slot">DOS</div>
+            <div class="brand-text">
+              <span class="brand-name">STUDENT PORTAL</span>
+              <span class="brand-tagline">DOS Multi Services Pvt. Ltd.</span>
+            </div>
+          </a>
+          <a href="../index.html" class="btn btn-sm btn-ghost">Home</a>
+        </div>
+
+        <div class="alert alert-info text-sm">
+          <strong>Security Architecture:</strong> Production login authenticates via HTTPS <code>POST /api/v1/auth/login</code> with server-verified sessions and Role-Based Access Control (RBAC). Passwords are never stored in browser LocalStorage.
+        </div>
+
+        <div id="studentAuthMessage"></div>
+
+        <form id="studentLoginForm" novalidate>
+          <div class="form-group">
+            <label class="form-label">Student Email or ID</label>
+            <input type="email" name="email" class="form-control" placeholder="student@dosnpl.com" required>
+          </div>
+          <div class="form-group">
+            <label class="form-label">Password</label>
+            <input type="password" name="password" class="form-control" placeholder="••••••••" required>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width:100%;">Sign In via Backend API</button>
+        </form>
+
+        <hr style="margin:20px 0;border:none;border-top:1px solid var(--slate-200);">
+        <button type="button" id="enterStudentDemoBtn" class="btn btn-green" style="width:100%;">Launch Demo Student Preview</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Student Portal Workspace -->
+  <div id="studentPortalShell" class="portal-shell" style="display:none;">
+    <aside id="studentSidebar" class="portal-sidebar">
+      <div class="portal-brand">
+        <div class="brand-logo-slot" style="width:36px;height:36px;font-size:0.85rem;">DOS</div>
+        <span>Student Portal</span>
+      </div>
+      <nav class="portal-nav" aria-label="Student Navigation">
+        <button type="button" class="portal-nav-btn active" data-panel="panelProfile">&#128100; Student Profile</button>
+        <button type="button" class="portal-nav-btn" data-panel="panelCourses">&#128218; Enrolled Courses</button>
+        <button type="button" class="portal-nav-btn" data-panel="panelResults">&#128202; Mock Test History &amp; Results</button>
+        <button type="button" class="portal-nav-btn" data-panel="panelResources">&#128196; Study Materials</button>
+        <button type="button" class="portal-nav-btn" data-panel="panelNotices">&#128226; Notices &amp; Announcements</button>
+        <a href="../mock-test.html" class="portal-nav-btn">&#9201; Take New Mock Test</a>
+        <a href="../index.html" class="portal-nav-btn">&larr; Back to Website</a>
+      </nav>
+    </aside>
+
+    <div class="portal-main">
+      <header class="portal-header">
+        <div class="flex-center">
+          <button type="button" id="studentSidebarToggle" class="btn btn-sm btn-ghost portal-mobile-toggle">&#9776; Menu</button>
+          <h1 style="font-size:1.25rem;font-weight:800;color:var(--navy-900);">Welcome, <span id="studentHeaderName">Student</span></h1>
+        </div>
+        <button type="button" id="studentLogoutBtn" class="btn btn-sm btn-outline">Sign Out</button>
+      </header>
+
+      <div class="portal-content">
+        <section id="panelProfile" class="portal-panel active">
+          <h2 style="font-size:1.2rem;font-weight:800;color:var(--navy-900);margin-bottom:14px;">Student Profile</h2>
+          <div id="studentProfileCard" class="card card-static mb-3"></div>
+        </section>
+
+        <section id="panelCourses" class="portal-panel">
+          <h2 style="font-size:1.2rem;font-weight:800;color:var(--navy-900);margin-bottom:14px;">Enrolled Courses &amp; Progress</h2>
+          <div id="studentEnrolledCourses" class="grid grid-2"></div>
+        </section>
+
+        <section id="panelResults" class="portal-panel">
+          <h2 style="font-size:1.2rem;font-weight:800;color:var(--navy-900);margin-bottom:14px;">Mock Test History &amp; Examination Results</h2>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr><th>Examination Title</th><th>Category</th><th>Marks / Score</th><th>Status</th><th>Date</th></tr>
+              </thead>
+              <tbody id="studentTestHistoryBody"></tbody>
+            </table>
+          </div>
+        </section>
+
+        <section id="panelResources" class="portal-panel">
+          <h2 style="font-size:1.2rem;font-weight:800;color:var(--navy-900);margin-bottom:14px;">Learning Resources &amp; Downloadable Study Materials</h2>
+          <div id="studentResourcesGrid" class="grid grid-2"></div>
+        </section>
+
+        <section id="panelNotices" class="portal-panel">
+          <h2 style="font-size:1.2rem;font-weight:800;color:var(--navy-900);margin-bottom:14px;">Campus Notices &amp; Batch Announcements</h2>
+          <div id="studentNoticesList"></div>
+        </section>
+      </div>
+    </div>
+  </div>
+
+  <script src="../assets/js/api.js"></script>
+  <script src="../assets/js/student.js"></script>
+</body>
+</html>

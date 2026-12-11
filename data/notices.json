@@ -1,0 +1,39 @@
+﻿[
+  {
+    "id": "notice-01",
+    "title": "New Batch: NFRS Based Professional Accounting & Tally Prime",
+    "date": "2026-12-13",
+    "category": "Admission Notice",
+    "status": "Admissions Open",
+    "timing": "Morning 7:00 AM & Evening 5:00 PM",
+    "description": "Hands-on 3-month practical training covering Manual Accounting, Tally Prime, Swastik, VAT, TDS/eTDS, Payroll, and AI Tools for Accountants. Limited to 20 seats per lab batch."
+  },
+  {
+    "id": "notice-02",
+    "title": "EPS-TOPIK & UBT Special Morning Practice Batch Starting",
+    "date": "2026-12-15",
+    "category": "Korean Language",
+    "status": "Enrolling Now",
+    "timing": "6:30 AM - 8:00 AM (Sun-Fri)",
+    "description": "Focused UBT Reading + Listening test practice with weekly 40-question online and lab simulations. Free diagnostic mock test available on our website."
+  },
+  {
+    "id": "notice-03",
+    "title": "German A1 & B1 Intensive Batches for Ausbildung Aspirants",
+    "date": "2026-12-18",
+    "category": "German Language",
+    "status": "Admissions Open",
+    "timing": "Day 11:30 AM (A1) & Evening 4:30 PM (B1)",
+    "description": "Structured Goethe-aligned German classes with daily Sprechen (speaking) and HÃ¶ren (listening) practice plus Ausbildung CV & interview orientation."
+  },
+  {
+    "id": "notice-04",
+    "title": "Advanced Excel & AI for Office Professionals Weekend Workshop",
+    "date": "2026-12-20",
+    "category": "Computer Training",
+    "status": "Registration Open",
+    "timing": "Saturday & Evening Track",
+    "description": "Learn XLOOKUP, PivotTables, Power Query dashboards, and AI prompt workflows for office reporting and automation."
+  }
+]
+

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://www.dosnpl.com/</loc><priority>1.0</priority></url>
+  <url><loc>https://www.dosnpl.com/about.html</loc><priority>0.8</priority></url>
+  <url><loc>https://www.dosnpl.com/accounting.html</loc><priority>0.95</priority></url>
+  <url><loc>https://www.dosnpl.com/computer.html</loc><priority>0.95</priority></url>
+  <url><loc>https://www.dosnpl.com/korean.html</loc><priority>0.95</priority></url>
+  <url><loc>https://www.dosnpl.com/german.html</loc><priority>0.95</priority></url>
+  <url><loc>https://www.dosnpl.com/mock-test.html</loc><priority>0.95</priority></url>
+  <url><loc>https://www.dosnpl.com/digital-services.html</loc><priority>0.9</priority></url>
+  <url><loc>https://www.dosnpl.com/gallery.html</loc><priority>0.7</priority></url>
+  <url><loc>https://www.dosnpl.com/blog.html</loc><priority>0.85</priority></url>
+  <url><loc>https://www.dosnpl.com/jobs.html</loc><priority>0.85</priority></url>
+  <url><loc>https://www.dosnpl.com/contact.html</loc><priority>0.85</priority></url>
+</urlset>

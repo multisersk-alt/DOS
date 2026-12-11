@@ -1,0 +1,143 @@
+/* ==========================================================================
+   DOS MULTI SERVICES PVT. LTD. - Responsive Breakpoints (Mobile-First Polish)
+   ========================================================================== */
+
+@media (max-width: 1120px) {
+  .main-nav {
+    gap: 2px;
+  }
+  .nav-link {
+    padding: 7px 8px;
+    font-size: 0.82rem;
+  }
+  .footer-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 980px) {
+  .mobile-menu-btn {
+    display: inline-flex;
+  }
+
+  .main-nav {
+    position: fixed;
+    top: var(--header-height);
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: var(--white);
+    flex-direction: column;
+    align-items: stretch;
+    padding: 20px;
+    gap: 6px;
+    overflow-y: auto;
+    transform: translateX(100%);
+    transition: transform var(--transition-base);
+    z-index: 980;
+    border-top: 1px solid var(--slate-200);
+  }
+
+  .main-nav.open {
+    transform: translateX(0);
+  }
+
+  .nav-link {
+    padding: 12px 14px;
+    font-size: 0.98rem;
+    justify-content: space-between;
+  }
+
+  .dropdown-menu {
+    position: static;
+    opacity: 1;
+    visibility: visible;
+    transform: none;
+    box-shadow: none;
+    border: none;
+    background: var(--slate-50);
+    margin: 4px 0 8px 12px;
+    display: none;
+  }
+
+  .nav-item.open > .dropdown-menu {
+    display: block;
+  }
+
+  .hero-grid {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+
+  .hero-floating-card {
+    position: static;
+    margin-top: 14px;
+    max-width: 100%;
+  }
+
+  .grid-4 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .grid-3, .gallery-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .exam-layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 720px) {
+  .top-bar {
+    display: none;
+  }
+
+  .section {
+    padding-block: 48px;
+  }
+
+  .header-actions .btn-outline-mobile-hide {
+    display: none;
+  }
+
+  .grid-2, .grid-3, .grid-4, .gallery-grid, .form-grid, .footer-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-trust-row {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 10px;
+  }
+
+  .trust-metric strong {
+    font-size: 1.1rem;
+  }
+
+  .floating-whatsapp span {
+    display: none;
+  }
+
+  .floating-whatsapp {
+    padding: 14px;
+  }
+}
+
+@media (max-width: 440px) {
+  .brand-tagline {
+    display: none;
+  }
+
+  .header-actions .btn {
+    padding: 8px 12px;
+    font-size: 0.8rem;
+  }
+
+  .hero-ctas .btn {
+    width: 100%;
+  }
+
+  .palette-grid {
+    grid-template-columns: repeat(5, 1fr);
+  }
+}
